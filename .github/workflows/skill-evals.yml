@@ -83,7 +83,7 @@ jobs:
       # mongodb's *optional* peer deps be present in the lock, npm 11 prunes them,
       # and `npm ci` rejects a lock built by the other one. promptfoo 0.122.2 also
       # requires node >=22.22.0, so Node 22 sat right on its floor.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
 
